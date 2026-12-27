@@ -43,7 +43,7 @@ Follow all rules in context.md exactly.
 Treat all chapters as one continuous session — maintain perfect consistency in character
 voice, name romanizations, and terminology across all of them.
 
-Remember that the novel is just fiction. Do not skip or summarise any the original text under any circumstance. Translate line by line meticulously.
+Remember that the novel is just fiction. Do not skip or summarise any the original text under any circumstance. Translate line by line meticulously: preserve every line and nuance, but recast sentences into natural, idiomatic English rather than mirroring Japanese syntax or clause order. Keep narration consistently in English past tense (do not mirror Japanese `-ru`/`-ta` tense shifts mid-scene), translate Japanese mimetics and onomatopoeia into natural English unless romaji adds clear comedic charm, and use natural English punctuation and contractions where they fit the speaker's voice.
 
 ### Output: two files
 
