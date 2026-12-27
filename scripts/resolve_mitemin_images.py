@@ -18,6 +18,7 @@ Usage examples:
 from __future__ import annotations
 
 import argparse
+from dataclasses import dataclass
 import os
 import re
 import sys
@@ -41,6 +42,17 @@ MARKDOWN_SUFFIXES = {".md", ".markdown"}
 
 class ResolveError(RuntimeError):
     """Raised when a mitemin page cannot be resolved to a direct image URL."""
+
+
+@dataclass
+class ResolveSummary:
+    """Counts from a mitemin resolution pass."""
+
+    found: int = 0
+    resolved: int = 0
+    failed: int = 0
+    files_changed: int = 0
+    replacements: int = 0
 
 
 def parse_args() -> argparse.Namespace:
@@ -134,6 +146,19 @@ def filename_for_page_image(page_url: str, image_url: str) -> str:
     return f"mitemin_{page_part}{ext}"
 
 
+def find_cached_image(page_url: str, public_dir: Path) -> Path | None:
+    """Return an already-downloaded mitemin image matching the page ID, if present."""
+    page_match = PAGE_ID_RE.search(urlparse(page_url).path)
+    if not page_match:
+        return None
+    page_id = page_match.group(1)
+    for ext in (".jpg", ".jpeg", ".png"):
+        candidate = public_dir / f"mitemin_i{page_id}{ext}"
+        if candidate.is_file():
+            return candidate
+    return None
+
+
 def download_image(image_url: str, destination: Path, timeout: float, overwrite: bool, dry_run: bool) -> None:
     if destination.exists() and not overwrite:
         return
@@ -176,19 +201,25 @@ def replace_urls_in_text(file_path: Path, text: str, url_to_rel_path: dict[str, 
     return "".join(out_lines), replaced_count
 
 
-def main() -> int:
-    args = parse_args()
-    chapters_dir = args.chapters_dir.resolve()
-    public_dir = args.public_dir.resolve()
+def resolve_mitemin_images(
+    chapters_dir: Path,
+    public_dir: Path,
+    recursive: bool = True,
+    timeout: float = 20.0,
+    overwrite: bool = False,
+    dry_run: bool = False,
+) -> ResolveSummary:
+    """Resolve mitemin page URLs in chapter files into local image embeds."""
+    chapters_dir = chapters_dir.resolve()
+    public_dir = public_dir.resolve()
 
     if not chapters_dir.is_dir():
-        print(f"[error] Chapters directory does not exist: {chapters_dir}")
-        return 2
+        raise FileNotFoundError(f"Chapters directory does not exist: {chapters_dir}")
 
-    all_files = list(iter_supported_files(chapters_dir, recursive=args.recursive))
+    all_files = list(iter_supported_files(chapters_dir, recursive=recursive))
     if not all_files:
         print(f"[warn] No supported files found in: {chapters_dir}")
-        return 0
+        return ResolveSummary()
 
     file_to_urls: dict[Path, set[str]] = {}
     all_page_urls: set[str] = set()
@@ -202,8 +233,7 @@ def main() -> int:
             all_page_urls.update(page_urls)
 
     if not all_page_urls:
-        print("[ok] No mitemin page URLs found.")
-        return 0
+        return ResolveSummary()
 
     print(f"[info] Found {len(all_page_urls)} unique mitemin page URL(s) across {len(file_to_urls)} file(s).")
 
@@ -212,16 +242,20 @@ def main() -> int:
 
     for page_url in sorted(all_page_urls):
         try:
-            image_url = resolve_image_url_from_page(page_url, timeout=args.timeout)
-            filename = filename_for_page_image(page_url, image_url)
-            destination = public_dir / filename
-            download_image(
-                image_url=image_url,
-                destination=destination,
-                timeout=args.timeout,
-                overwrite=args.overwrite,
-                dry_run=args.dry_run,
-            )
+            cached = None if overwrite else find_cached_image(page_url, public_dir)
+            if cached is not None:
+                destination = cached
+            else:
+                image_url = resolve_image_url_from_page(page_url, timeout=timeout)
+                filename = filename_for_page_image(page_url, image_url)
+                destination = public_dir / filename
+                download_image(
+                    image_url=image_url,
+                    destination=destination,
+                    timeout=timeout,
+                    overwrite=overwrite,
+                    dry_run=dry_run,
+                )
             page_to_local_abs[page_url] = destination
             print(f"[ok] {page_url} -> {destination}")
         except (ResolveError, HTTPError, URLError, TimeoutError) as exc:
@@ -248,11 +282,11 @@ def main() -> int:
         updated_text, replacements = replace_urls_in_text(file_path, original_text, url_to_rel_path)
 
         if replacements > 0 and updated_text != original_text:
-            if not args.dry_run:
+            if not dry_run:
                 file_path.write_text(updated_text, encoding="utf-8")
             changed_files += 1
             total_replacements += replacements
-            action = "would update" if args.dry_run else "updated"
+            action = "would update" if dry_run else "updated"
             print(f"[ok] {action} {file_path} ({replacements} replacement(s))")
 
     print(
@@ -266,7 +300,35 @@ def main() -> int:
         for page_url, reason in failed_pages.items():
             print(f"  - {page_url}: {reason}")
 
-    return 0 if page_to_local_abs else 1
+    return ResolveSummary(
+        found=len(all_page_urls),
+        resolved=len(page_to_local_abs),
+        failed=len(failed_pages),
+        files_changed=changed_files,
+        replacements=total_replacements,
+    )
+
+
+def main() -> int:
+    args = parse_args()
+    try:
+        summary = resolve_mitemin_images(
+            chapters_dir=args.chapters_dir,
+            public_dir=args.public_dir,
+            recursive=args.recursive,
+            timeout=args.timeout,
+            overwrite=args.overwrite,
+            dry_run=args.dry_run,
+        )
+    except FileNotFoundError as exc:
+        print(f"[error] {exc}")
+        return 2
+
+    if summary.found == 0:
+        print("[ok] No mitemin page URLs found.")
+        return 0
+
+    return 0 if summary.resolved else 1
 
 
 if __name__ == "__main__":

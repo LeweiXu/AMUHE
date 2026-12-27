@@ -21,6 +21,8 @@ from pathlib import Path
 from ebooklib import epub
 from markdown import markdown as md_to_html
 
+from scripts.resolve_mitemin_images import resolve_mitemin_images
+
 
 ARC_DEFINITIONS: list[tuple[str, int, int | None]] = [
 	("Arc 1: The Pure", 1, 24),
@@ -341,6 +343,7 @@ def directory_txt_to_epub(
 	identifier: str,
 	encoding: str,
 	recursive: bool,
+	resolve_mitemin: bool = True,
 ) -> int:
 	"""Build a single EPUB from chapter TXT files.
 
@@ -348,6 +351,14 @@ def directory_txt_to_epub(
 	"""
 	if not input_dir.exists() or not input_dir.is_dir():
 		raise ValueError(f"Input must be an existing directory: {input_dir}")
+
+	project_root = Path(__file__).resolve().parent
+	if resolve_mitemin:
+		resolve_mitemin_images(
+			chapters_dir=input_dir,
+			public_dir=project_root / "public",
+			recursive=recursive,
+		)
 
 	chapter_sources = load_chapter_sources(input_dir, encoding=encoding, recursive=recursive)
 	if not chapter_sources:
@@ -386,7 +397,6 @@ def directory_txt_to_epub(
 
 	chapters: list[epub.EpubHtml] = []
 	chapter_pairs: list[tuple[ChapterSource, epub.EpubHtml]] = []
-	project_root = Path(__file__).resolve().parent
 	image_cache: dict[str, str] = {}
 	used_image_names: set[str] = set()
 	for idx, source in enumerate(chapter_sources, start=1):
@@ -485,6 +495,11 @@ def build_parser() -> argparse.ArgumentParser:
 		action="store_true",
 		help="Include .txt files in subdirectories",
 	)
+	parser.add_argument(
+		"--no-resolve-mitemin",
+		action="store_true",
+		help="Skip resolving mitemin.net page links to local images before compiling",
+	)
 	return parser
 
 
@@ -504,6 +519,7 @@ def main() -> None:
 		identifier=args.identifier,
 		encoding=args.encoding,
 		recursive=args.recursive,
+		resolve_mitemin=not args.no_resolve_mitemin,
 	)
 	print(f"Done. Wrote EPUB with {count} chapter(s): {output_epub}")
 
