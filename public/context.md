@@ -1,5 +1,5 @@
 # A Maiden's Unwanted Heroic Epic — Knowledge Base
-*Current coverage: Chapters 1–378*
+*Current coverage: Chapters 1–370*
 *Update this file after each translated chapter.*
 
 ---
@@ -548,15 +548,25 @@ All established romanizations. Do not deviate. Flag any new name in translator n
 | 真名 | true name | Stake of a Kreisharana duel: the loser's true name forfeit (C.378) |
 | アルベラン (in Bazarishe arc) | Alberan | Already in KB; here used as her personal title — "the Alberan," a divine designation rather than a kingdom (kingdom comes after) |
 | 獅子鷲 (Bazarishe-era usage) | griffin | Already in KB as グリフィン; C.373–378 use 獅子鷲 (lit. "lion-eagle") for the Kreisharana mounts. Treat as same creature; render "griffin" as elsewhere; the character form 獅子鷲 is the older Old-Tongue word |
-| 八岐大蛇 | Yamata-no-Orochi | C.377 spin-off: tentacle origin for the eight-headed serpent of myth |
-| にゅるるん語 / 触手話 | Nyururun Language / tentacle-sign | C.377: tentacle communication via mana-vibrations + tentacle-sign |
-| にゅるりんがる | Nyururingual | C.377: necklace-type Nyururun-language translator invented by Magical Krische |
-| Ｂ型触手保護法 | Type-B Tentacle Protection Law | C.377: enacted by Queen Kreschenta in modern AU |
-| 籠の中の触手 | The Tentacle in the Cage | C.377 in-universe drama title — tentacle-arranged version of *Birdcage* |
-| にゅるすれん | Nyurusren | C.377: tentacle paradise; reframed by Nyururun as the meeting with Bery and the others |
-| 鳥籠 (drama) | Birdcage | Existing manor-romance drama in modern AU; tentacle-version becomes *The Tentacle in the Cage* (C.377) |
-| 栗須アリネ | Kurisu Arine | Anne's pen name as a novelist in modern AU (C.377) |
-| ギルギル | Gilgil | Already in KB; C.377 reaffirms as Magical Bery's Demon King |
+| 八岐大蛇 | Yamata-no-Orochi | C.365 spin-off: tentacle origin for the eight-headed serpent of myth |
+| にゅるるん語 / 触手話 | Nyururun Language / tentacle-sign | C.365: tentacle communication via mana-vibrations + tentacle-sign |
+| にゅるりんがる | Nyururingual | C.365: necklace-type Nyururun-language translator invented by Magical Krische |
+| Ｂ型触手保護法 | Type-B Tentacle Protection Law | C.365: enacted by Queen Kreschenta in modern AU |
+| 籠の中の触手 | The Tentacle in the Cage | C.365 in-universe drama title — tentacle-arranged version of *Birdcage* |
+| にゅるすれん | Nyurusren | C.365: tentacle paradise; reframed by Nyururun as the meeting with Bery and the others |
+| 鳥籠 (drama) | Birdcage | Existing manor-romance drama in modern AU; tentacle-version becomes *The Tentacle in the Cage* (C.365) |
+| 栗須アリネ | Kurisu Arine | Anne's pen name as a novelist in modern AU (C.365) |
+| ギルギル | Gilgil | Already in KB; C.365 reaffirms as Magical Bery's Demon King |
+| キシアラ | Kishiara | "Stone-stacking dragon" (石積み竜); eccentric dragon who stacked rocks on mountaintops in the distant past; left for the source to explore the world and never returned; part of Greybyalbe's summit is its work (C.366; tentative romanization) |
+| おっきい岩があるとこ | The Place With the Big Rock | Uninhabited island east of the Alberan Continent, ~2 ri across; house-sized rock placed by Kishiara atop an arched cliff; mostly sunken in the real world (C.366) |
+| 畑山喜助 (キスケ) | Hatakeyama Kisuke | Eastern boy, 11 at start of C.367; orphaned by bandits; taught by Selene and Lila for one cycle of the moon; rebuilds his settlement, opens a dojo; later called Okina-sensei; surname reading tentative |
+| 山の翁 | Old Man of the Mountain | Monkey ayakashi struck down by Kisuke; the only time he used his sword in earnest (C.367, mention only) |
+| ジリアン | Jilian | Black tea leaf with a refreshing fragrance; better straight than as milk tea (C.368; tentative romanization) |
+| エブリス山脈 | Ebris Mountains | Mountain range in the southeast of the continent; habitat of a flying lizard whose tail Gururun loves (C.368; tentative romanization) |
+| ロクラウ | Rokrau | Place in the outside world known for its cheese-rolling festival, which Selene once won (C.369; tentative romanization) |
+| 死糸の森 | Forest of Death-Threads | Sea of trees that is entirely the territory of spider magical beasts; the household went sightseeing there once (C.369) |
+| 藤之はしる | Fujino Hashiru | Artist of the comic adaptation (C.368 author's note; reading tentative) |
+| 雨銛 | Amemori | Composition for the comic adaptation (C.368 author's note; reading tentative) |
 ## RECURRING TERMS
 
 | Japanese | English | Notes |
@@ -731,6 +741,44 @@ All established romanizations. Do not deviate. Flag any new name in translator n
 | 楽園の教え | teaching of paradise | Religion spread by the Papal Court using Reine's paintings; frames Elsren as an afterlife/heavenly paradise to be reached; developed without Reine's knowledge over 2–3 years; distinct from Fiiri's and Reine's original concept |
 | 三大公 | Three Grand Dukes | Gorzarius Rukazan, Oruros Natrias, Kirias Liberslebe; next in power below the empress; established at the transition to the Holy Empire |
 | ナートリアス家 / リーバスレーベ家 | Natrias / Liberslebe | Two of the Three Grand Ducal houses; their families later form the historical three great ducal houses of the Elsren Holy Empire (consistent with earlier lore) |
+| 漂流ツアー | Adrift-at-Sea Tour | Christand household recurring trip; the 123rd discovered the C.366 island |
+| 石積み探検隊ツアー | Stone-Stacking Expedition Tour | Irregular trip in search of Kishiara's rock-stackings; held some sixty-seven times (C.366) |
+| 戦術的クッキー権 / クッキー権 | Tactical Cookie Right / Cookie Right | Permitted mid-match feeding of Krische and Kreschenta to neutralize them; once per set (C.366) |
+| 操気の術 / 操気 | the art of ki-manipulation / ki-manipulation | Eastern term, apparently equivalent to mana-based physical enhancement (C.367) |
+| 操気の起こり | the onset of ki-manipulation | The telltale stirring of ki before a strike; 起こり alone = "the onset" (C.367) |
+| 一つの太刀 | the single stroke | Ultimate of the sword handed down by Kisuke's great-grandfather; whole-body strength conveyed without excess or lack (C.367) |
+| 三方一点 | three directions and one point | Diagonal cut, horizontal sweep, upward slash, plus the thrust (C.367) |
+| 刃圏 | blade's reach | Range within which a swordsman can strike at will (C.367) |
+| 月の剣 | the sword of the moon | Selene's term for mastery over the opponent's body as well as one's own; "higher than the mountain" (C.367) |
+| 棒振り遊び | playing with a stick | Selene's self-deprecating term for swordsmanship without a purpose (C.367) |
+| 青崩石 | blue-crumble stone | Explosive weapon from the continent; likely the eastern name for Bonjara / Baumje Ira, not confirmed in text (C.367) |
+| 縮地 | shukuchi | Legendary art of crossing distance in an instant; left untranslated (C.367) |
+| 妖 / 人妖 / 妖魔 | ayakashi | Uncanny beings of the eastern country; some take human form (C.367) |
+| 月落とし | Moon-Drop | Kisuke's overhead strike with a half-step retreat, using height and interval (C.367) |
+| 翁先生 | Okina-sensei | Respectful address for an aged sword master; used for Kisuke's great-grandfather and later for Kisuke (C.367) |
+| デレデレ期 | Lovey-Dovey Phase | Krische's irregular state, once or twice a month, of wanting to be spoiled all day (C.368–370) |
+| プリプリ期 / ぷりぷり期 | Huffy Phase | Selene's state, once or twice a season, of wanting a contest with Bery; follows 'Huffy Kreschenta' (C.368–370) |
+| テクテク期 | Trot-Trot Phase | Kreschenta's state, once or twice a year, of walking about by herself with a queenly sense of mission (C.368–370) |
+| カキカキ期 | Scribble-Scribble Phase | Anne's state while absorbed in writing a story (C.368) |
+| モグモグ期 | Munch-Munch Phase | Lila's state after finishing her training, when she wants a lot of meat (C.368) |
+| わるい子モード | Bad-Child Mode | Krische's high-difficulty state within the Lovey-Dovey Phase (C.368) |
+| 妹モード | Little Sister Mode | Kreschenta shrinking herself to draw out Krische's big-sisterly side (C.368) |
+| わんわんモード | Woof-Woof Mode | Kreschenta's fully spoiled state; cf. 'Woof-Woof Kreschenta' (C.369) |
+| ぷりぷりプリンセス / ぷりぷりメイドプリンセス | Huffy Princess / Huffy Maid Princess | Bery's labels for a displeased Kreschenta / Krische (C.368) |
+| 好き好きバルーン機構 | Love-Love Balloon Mechanism | Bery's model of Krische: affection only adds, and bursts if overfilled (C.369) |
+| ぷんすかエンジン機構 | Fuming Engine Mechanism | Bery's model of Kreschenta: stored displeasure is released as happiness when doted on (C.369) |
+| わたくしは偉いのですわバルブ | I Am Great Valve | Part of the Fuming Engine (C.369) |
+| ぷりなでサイクル | Huff-and-Pat Cycle | Alternation of huffing and head-patting that keeps the Fuming Engine running (C.369) |
+| ぐるるん語 | Gururunese | Gururun's language of pitches and tail gestures; very detailed on cuts of meat (C.368) |
+| 養精箱 | sprite-hive | Box in which wind sprites collect nectar; subject of the Selene–Bery contest (C.370) |
+| お祭り巡り | festival tour | Trip about once every fifty years to sell off surplus magical beast meat at food stalls (C.368–370) |
+| 蒼角 | azure-horn | Goat-type magical beast; soft meat (C.368) |
+| 蒼月熊 | azure-moon bear | Magical beast whose stiff hair is used for Gururun's brush (C.368) |
+| 青トゲトゲ | Blue Prickly | Krische's name for a rare hedgehog magical beast; soft, delicious meat (C.369) |
+| 島喰み | isle-eater | Sea-dwelling magical beast of legend (C.368) |
+| 狼人 | wolf-people | Beastkin race artificially created in the Kleinmeil era, like cat-people (C.368) |
+| 南方エルン語 | Southern Ern | Language of the south in the outside world (C.369; tentative romanization) |
+| ケイプ語 | Keip | Language in the outside world (C.369; tentative romanization) |
 ## TRANSLATION DECISIONS
 
 - 湾曲した剣 = "curved sword" (not "sabre"). Large variant: 大曲剣 = "great curved sword."
@@ -1144,6 +1192,53 @@ All established romanizations. Do not deviate. Flag any new name in translator n
 - ヴェルザーディア (C.330 strength table) = "Belzadia Nitrias" alternative reading (キャラ二人混同回避): the strength comparison ranks "ニトリアス" at the war-god / undefeated tier alongside "Vinsreel," "Bogan," etc.; this is the existing Nitrias of the east.
 - 強さ比較表 (C.330) = "strength comparison table" — narrator's mock RPG-style power tier-list. Tier names rendered as "Krische" / "Monsters (battlefield-matchless)" / "Superhumans (can stand up to a Jade Tiger)" / "Veterans" / "Mana-holders" / "Hand-to-hand boasters." Symbols ※ (first-meeting-killer marker) preserved inline.
 - 暗殺者ベリー (C.330 commentary) = "Assassin Bery" — narrator's parenthetical for the period during which Bery seriously trained to kill Roland and was, in fact, quite strong; informal narrator coinage.
+- 夏と海、お嬢さまと使用人 (C.366 title) = "Summer and the Sea, the Lady and Her Servant" (follows "The Lady and Her Servant" from C.341; Bery's spoken お嬢さま remains "ojou-sama")
+- 山中、月を仰ぎ見て (C.367 title) = "In the Mountains, Gazing Up at the Moon"
+- クリシェ（ペット付き） = "Krische (with pet)" (narrator's running label for Krische holding Kreschenta in the ball game)
+- ペットレシーブ = "pet receive"; 寝そべりブロック / 寝そべりレシーブ = "lying-down block" / "lying-down receive"
+- ツーアタック = "two-attack" (volleyball term; T/N on first use)
+- お馬鹿二人 = "the two fools" (Selene's narration for Krische and Kreschenta)
+- 贅肉 (Selene on Bery's figure) = "excess flesh"
+- 拗ね拗ねお嬢さま = "sulky-sulky ojou-sama"; 焼き焼き = "grill-grill" (Bery's doubled playful register)
+- 負けわんちゃん = "losing doggy"; 負け犬 = "losing dog"
+- 言の葉魔法のアルベリネア = "the Alberinea of word-magic" (Selene's description of Bery)
+- 精霊巫女 (C.366) = "priestess of the divine being" (variant of 聖霊の巫女; same rendering)
+- リーガレイブ (C.366) = "Rigaleiwe" (variant spelling of リーガレイヴ)
+- グラバヤールベ (C.366) = "Greybyalbe" (same variant as C.295)
+- せれね / りら (hiragana, C.367) = "Selene" / "Lila" (hiragana reflects Kisuke's hearing; established romanizations kept, T/N on first use)
+- 『』 dialogue in C.367 = kept in 『』 when it is speech in a language Kisuke does not understand; recalled speech in 『』 is rendered in italics with quotation marks
+- -殿 = "-dono" (Kisuke's address for Selene; honorific kept)
+- 父上 = "Chichi-ue"; 曾爺様 = "Hii-jii-sama" (honorifics kept)
+- は (Kisuke's formal assent) = "Yes, Master"
+- Lila's speech to Kisuke (C.367) = casual and gentle, as to a child ("okay?" for ～ようね); remains formal (です/ます) with Selene
+- 当然 (C.367) = "natural" (key word in Lila's teaching on training; kept consistent through the chapter)
+- 理 (C.367) = "principle" (as in 天地自然の理 = "the principle of heaven and earth and nature")
+- 虚 (C.367) = "emptiness" / "a moment of emptiness" (the unguarded instant that is struck)
+- 速い / 早い (C.367) = "fast" / "early" (the source contrasts speed with earliness of arrival)
+- 上段 / 大上段 = "overhead guard" / "high overhead"
+- 袈裟 / 横薙ぎ / 斬り上げ / 突き = "diagonal cut" / "horizontal sweep" / "upward slash" / "thrust"
+- 天下無双 (Selene on Bery) = "peerless-under-heaven"
+- 海底沈没ツアー (C.367 coda) = "undersea-sinking tour" (existing rendering)
+- ベリーベリー・ベリーハード (C.368–370 title arc) = "Bery Bery, Very Hard" (puns on Bery/very, which share the spelling ベリー; 朝 / 昼 / 昼過ぎ = "Morning" / "Noon" / "Past Noon")
+- お嬢さま in Bery's first-person narration = "ojou-sama" (same as in her dialogue; lowercase except at the start of a sentence)
+- ねえさま (Bery → Lazura) = "Nee-sama"; おねえさま (Lazura's self-reference to Bery) = "Onee-sama"
+- ベリー品評会 = "Bery Appraisal Show" (今朝のベリー品評会 = 'This Morning's Bery Appraisal Show')
+- 対クリシェ様用の必殺剣『今日はお揃い』 = "certain-kill sword against Krische-sama, 'Today We Match'" (第二の剣 = "the second blade"; 返しの刃 = "a returning blade")
+- プリンセスサンドイッチ = "Princess Sandwich" (Bery caught between Krische and Kreschenta)
+- エレガントクイーン仕様 = "Elegant Queen Edition"
+- おねむ = "sleepy-sleepy"; おっき = "get uppy" (baby talk)
+- あーん = "aaah" when spoken, "aah" as a noun in narration
+- 一矢三鳥 = "three birds with one arrow"
+- 吠え面 = "howl in defeat" (Kreschenta on Bery)
+- 手品 = "sleight of hand" / "tricks"; 種 = "the trick" (Bery's description of her methods)
+- 背伸び = "standing on tiptoe" (kept literal; recurs from Bery's self-description to Lazura's words in C.370)
+- 小賢しい = "pettily cunning" (Kreschenta and Lazura both say it of Bery; kept consistent)
+- 主導権 = "the initiative"; 勝負 (Selene–Bery) = "contest"
+- 羽虫 (Kreschenta on wind sprites) = "winged bugs"
+- あちら / こちら = "the other side" / "over here" (original world / Krisneit)
+- 飛び蜥蜴 (C.368) = "flying lizard" (here an actual hunted magical beast, not Kreschenta's pejorative for Rigaleiwe)
+- 人妖 (C.368) = "ayakashi" (used here of sea legends outside the eastern country)
+- 半刻 (C.368) = "quarter-hour" (standard rendering kept)
 ## Measurements
 
 - 寸 ≈ inch, 尺 ≈ foot (~30 cm per author's note), 間/ken ≈ 2 yards, 丈 = 10 shaku ≈ 3m
